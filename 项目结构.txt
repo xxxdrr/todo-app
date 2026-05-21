@@ -1,0 +1,38 @@
+每日待办清单 - 项目结构
+========================
+
+项目目录: C:\Users\XXrx\todo-app
+
+文件列表:
+---------
+1. todo_app.py          - 主程序文件 (Python)
+2. hourly_reminder.py   - 整点提醒脚本
+3. requirements.txt     - 依赖包列表
+4. install.bat          - 安装脚本
+5. run.bat              - 启动脚本
+6. test_app.py          - 测试脚本
+7. README.md            - 说明文档
+8. 项目结构.txt         - 本文件
+
+功能说明:
+---------
+✓ 开机自动启动 - 程序会自动添加到Windows启动项
+✓ Edge浏览器提醒 - 打开Edge时会弹出今日待办任务提醒
+✓ 整点自动提醒 - 每个整点弹窗提醒，支持一键打开主界面
+✓ 多天任务管理 - 支持为不同日期创建任务清单
+✓ 任务自动顺延 - 未完成任务自动顺延到今天
+✓ 随心记 - 快速记录灵感和想法
+✓ 任务导入导出 - 支持JSON格式导入导出
+
+数据存储:
+---------
+所有数据存储在: %USERPROFILE%\todo_app_data\
+  - tasks.json      任务数据
+  - notes.json      随心记数据
+  - settings.json   设置（整点提醒开关等）
+
+开发环境:
+---------
+- Python 3.12
+- Tkinter (内置)
+- psutil (用于进程监控)
